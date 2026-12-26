@@ -1,7 +1,7 @@
 # VOLUTA PHerc. 842: an automatic unrolling, 105 turns with ink, first pass
 
 **This is a first automatic pass, not a finished scroll.** 30 % of the papyrus is on none of the turns (27 % when the smaller
-second layers count too). In places a turn jumps onto the neighbouring sheet, 5.6 % of the surface runs over holes where
+second layers count too). A turn jumps onto the neighbouring sheet about once on every 3 cm of line, 5.6 % of the surface runs over holes where
 no sheet was found, 2.7 % is stretched, and on 16 % the number of the turn is in doubt. The last three are marked,
 node by node. Look at the spot in the scan before you build on it.
 
@@ -101,9 +101,12 @@ same windows: where does a line stay 16 um or more away from all papyrus for 0.3
 | runs off the papyrus, measured | 128 |
 | line in these runs | 6.0 cm |
 
-So there is a jump or a fold cut short about every 5 cm. That is more for its length than in PHerc. 1451 (47 on 240 cm here, 33 on 285 cm there). At 34 more places the papyrus is pressed so hard that no border between the sheets can be seen, those are not counted.
+So the list has a jump or a fold cut short about every 5 cm. At 34 more places the papyrus is pressed so hard that no border between the sheets can be seen, those are not counted.
 One look does not find them all: the first had 37 of the 47 on its list, the second 20, and only 10 are on both lists. 8 of the 47 stood on the lists only as unclear, there the third look decided.
-If each look misses by chance, that makes about 74, but with so few in common this number is rough. `by_lot.csv` has every place with its coordinates in the scan. Somebody else may count a few more or less.
+If each look misses by chance, that makes about 74, but with so few in common this number is rough.
+On 26 December two programs that do not know the list searched the same lines, one by the scan and the winding model, one by the direction of the fibres. At 6 places both pointed at something that no look had marked. I mixed these 6 with 35 others and went through all of them twice more without names. At 2 of the 6 both looks saw a jump, at 1 more one of them did. Of 20 places drawn by lot none was a jump or a cut fold for either look. The two programs together had found only 4 of the 47 on the list, so most of what they do not find is missing on the list as well. That makes about 75 jumps and cut folds on the 240 cm, one every 3 cm or so. The margin is wide (50 to 150), because only 4 places were found both ways. `by_lot_search.csv` has the 6 places with both answers.
+This test is weaker here than on my other scrolls. Of 9 places that both first looks had called a jump the new looks called only one a jump again: at most of them the straightened strip shows one compact mass without layers, or the turn ends right there.
+`by_lot.csv` has every place on the list with its coordinates in the scan. Somebody else may count a few more or less.
 
 **My own tests.** They are quick and they are mine, so read them with care.
 
@@ -121,7 +124,7 @@ middle and 0.48 at the lowest, and none fits better anywhere else.
 
 - **Staying off the sample holder.** The scan still holds the tube and the printed parts around the scroll, and the outer turns had run onto them. 49.3 cm2 of that went out, 41.6 because the holder is brighter
   and 7.7 because it has no fibres. The second part I found only when I looked at the outermost turns without ink.
-- **Cutting every jump.** The cut wants a way of 12 voxels across the layers. Softer steps get past it, and so do sharp folds that a turn cuts off in a straight line. That is why a jump or a cut fold is left about every 5 cm.
+- **Cutting every jump.** The cut wants a way of 12 voxels across the layers. Softer steps get past it, and so do sharp folds that a turn cuts off in a straight line. That is why so many jumps and cut folds are left.
 - **The outermost turns.** From turn 135 on only pieces hold together, and along the lower edge the sheets are broken into small bits.
 - **Judging it by the winding model.** The model that made the count finds few of its own mistakes. The circles above were found by going through
   the lines one by one, and the cuts ask the scan alone.
@@ -150,9 +153,14 @@ The meshes alone are in the [release](https://github.com/AndreasHad04/voluta-phe
 | `ink/` | the ink map alone, same size |
 | `turns.csv` | area, first and last plane, marks and second layers of every turn |
 | `by_lot.csv` | the 47 jumps and cut folds in the 20 windows drawn by lot: place in the scan, which look found it, whether it is still in this version and whether the set marks it (the nearest grid point is marked, or one within 0.15 mm) |
+| `by_lot_search.csv` | the 6 places of a later search in the same windows: window, turn, place in the scan, what each of the two looks saw |
 | `locate.py`, `centre.csv` | which turns a point or a segment lies on, and the centre line it uses for the winding number |
 
 All sheets lie upright (high z is the top of the scroll) and are seen from the inner side.
+
+## Changes
+
+- **26 December 2026, a third search.** Two programs searched the same 20 windows. I expect about 75 jumps and cut folds there, as before, and the margin is told now (50 to 150). `by_lot_search.csv` is new. The meshes are the same.
 
 ## Licence and credits
 
