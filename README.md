@@ -17,6 +17,11 @@ where the number is in doubt. A place without colour can be wrong too. The dark 
 
 The strip in the browser, nothing to install: <https://andreashad04.github.io/voluta-pherc0842/>
 
+https://github.com/user-attachments/assets/56ef8d29-4b12-445e-a922-6b0c8eb3b31d
+
+*The closed scroll rolls open, in 44 seconds ([film page](https://andreashad04.github.io/voluta-pherc0842/film/), [in 4K](https://github.com/AndreasHad04/voluta-pherc0842/releases/latest/download/pherc0842_film_4k.mp4)). The shape, the papyrus and the ink come
+from the scan and the models, faults included. The colours, the light and the table are added. At 8 seconds the circles show three places where a turn jumps onto the next sheet.*
+
 ## Why
 
 PHerc. 842 is a carbonised papyrus scroll from Herculaneum, and it is still rolled up. I know of no other unrolling of it. A voluta is one turn of a rolled papyrus.
@@ -44,7 +49,7 @@ What goes in besides the scan are the winding model and the centre line of the s
 
 ## What came out
 
-105 flat meshes, one a turn, 4,907 cm2 over 8.2 cm of the height (planes 610 to 11,030 of the 7.91 um scan). Side by side they are a strip of 7.4 m. Where the torn edges of two neighbours
+105 flat meshes, one a turn, 4,907 cm2 over 8.2 cm of the height (planes 610 to 11,030 of the 7.91 um scan). Every grid point counts there for a square of 0.13 mm. When only squares with all four corners count it is 4,682 cm2. Side by side they are a strip of 7.4 m. Where the torn edges of two neighbours
 overlap (0.6 % of the area) the strip shows one of them, the single pictures show both.
 For the most part the lines follow the sheets. These are the places where they do not:
 
@@ -133,7 +138,7 @@ middle and 0.48 at the lowest, and none fits better anywhere else.
   node. Two pieces of one sheet fit together, two sheets on top of each other differ by one.
 - **Tell me where it jumps.** Open an issue with the place, and I will mend it in the next version.
 
-The meshes alone are in the [release](https://github.com/AndreasHad04/voluta-pherc0842/releases/latest) as two zips.
+The meshes alone are in the [release](https://github.com/AndreasHad04/voluta-pherc0842/releases/latest) as two zips, the film in 4K beside them.
 
 ## Files
 
