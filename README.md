@@ -1,6 +1,6 @@
-# VOLUTA PHerc. 842: an automatic unrolling, 105 turns with ink, first pass
+# VOLUTA PHerc. 842: 105 turns with ink, first pass
 
-**This is a first automatic pass, not a finished scroll.** 30 % of the papyrus is on none of the turns (27 % when the smaller
+**This is a first pass, not a finished scroll.** 30 % of the papyrus is on none of the turns (27 % when the smaller
 second layers count too). A turn jumps onto the neighbouring sheet about once on every 3 cm of line, 5.6 % of the surface runs over holes where
 no sheet was found, 2.7 % is stretched, and on 16 % the number of the turn is in doubt. The last three are marked,
 node by node. Look at the spot in the scan before you build on it.
@@ -45,7 +45,7 @@ once, without a traced surface, a seed or a point set by hand, and where that br
    it steep steps between two sheets.
 6. **Ink.** The public Studio ink model reads the layers around every turn. Nobody has edited what it found.
 
-What goes in besides the scan are the winding model and the centre line of the scroll, which a program found too. There is no public volume of this scroll yet. I rebuilt one from the X-ray projections the Vesuvius Challenge published in December, with [scrollrebuild](https://github.com/passhatk/scrollrebuild) by passhatk. The organisers have seen it and said it may be shown. They will make an official volume, and then I move the sheets onto it. The code follows under MIT in January.
+What goes in besides the scan are the winding model and the centre line of the scroll, which I worked out from the scan. There is no public volume of this scroll yet. I rebuilt one from the X-ray projections the Vesuvius Challenge published in December, with [scrollrebuild](https://github.com/passhatk/scrollrebuild) by passhatk. The organisers have seen it and said it may be shown. They will make an official volume, and then I move the sheets onto it. The code follows under MIT in January.
 
 ## What came out
 
@@ -89,7 +89,7 @@ from the scan itself and from the model that made the count. If you know a place
 
 **Places by lot, gone through one by one, twice.** The seed was written down first, then 20 windows of 5 x 5 mm across the scroll were drawn by lot over all turns and heights. In each
 window every line was followed enlarged, about 33 of them, and the list was closed before the marks of the set were opened. Then every line was pulled
-straight and gone through again without the first list, and where the two lists differ I looked a third time. The last two rows are measured by a program in the
+straight and gone through again without the first list, and where the two lists differ the places were looked at a third time. The last two rows are measured by a program in the
 same windows: where does a line stay 16 um or more away from all papyrus for 0.3 mm or more?
 
 | 20 windows, after the cut | |
@@ -141,7 +141,6 @@ middle and 0.48 at the lowest, and none fits better anywhere else.
 - **Find out where your own segment lies.** `python locate.py turns my_segment` lists the turns it lies on, so you see if it changes
   sheet on the way. `python locate.py turns 6490 2837 3619` does the same for one point, and `--csv numbers.csv` writes a winding number for every
   node. Two pieces of one sheet fit together, two sheets on top of each other differ by one.
-- **Tell me where it jumps.** Open an issue with the place, and I will mend it in the next version.
 
 The meshes alone are in the [release](https://github.com/AndreasHad04/voluta-pherc0842/releases/latest) as two zips, the film in 4K beside them.
 
