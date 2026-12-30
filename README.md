@@ -6,7 +6,7 @@
 
 https://github.com/user-attachments/assets/56ef8d29-4b12-445e-a922-6b0c8eb3b31d
 
-Nobody can download a volume of PHerc. 842 yet. I rebuilt one at 7.9 µm from the raw projections, with [scrollrebuild](https://github.com/passhatk/scrollrebuild) by passhatk, and unrolled the scroll in it. You get 105 turns, 7.4 m in a row, 4,907 cm² by grid points and 4,682 by full squares. It's not finished, and some turns change to the wrong sheet on the way.
+Nobody can download a volume of PHerc. 842 yet. I rebuilt one at 7.9 µm from the raw projections, with [scrollrebuild](https://github.com/passhatk/scrollrebuild) by passhatk, and unrolled the scroll in it. You get 105 turns, 7.4 m in a row, 4,907 cm² by grid points and 4,682 by full squares. Some turns change to the wrong sheet on the way.
 
 ## What's special here
 
