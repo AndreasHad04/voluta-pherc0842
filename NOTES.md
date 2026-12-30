@@ -2,7 +2,7 @@
 
 These notes belong to the [README](README.md). They were its text until 28 December 2026.
 
-**This is a first pass, not a finished scroll.** 30 % of the papyrus is on none of the turns (27 % when the smaller
+**This isn't a finished scroll.** 30 % of the papyrus is on none of the turns (27 % when the smaller
 second layers count too). A turn jumps onto the neighbouring sheet about once on every 3 cm of line, 5.6 % of the surface runs over holes where
 no sheet was found, 2.7 % is stretched, and on 16 % the number of the turn is in doubt. The last three are marked,
 node by node. Look at the spot in the scan before you build on it.
@@ -66,7 +66,7 @@ plane in the middle of the scroll. In much of this piece the sheets are pressed 
   1.5 times (2.7 %), 4 the number is in doubt (16 %): the winding model contradicts it, or the place lies beside a cut
   or where the surface slants across the layers.
 - **The numbers of the turns** grow outwards by one and start at 45. The first one is only the innermost sheet I found, so they are names and not a count from the centre.
-- **Ink.** The ink is what a model sees. It is not a reading, it also marks some fibres and cracks.
+- **Ink.** The ink comes from a model. It is not a reading, it also marks some fibres and cracks.
 
 ## The volume
 

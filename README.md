@@ -1,4 +1,4 @@
-# VOLUTA PHerc. 842: a first pass, 105 turns with ink, 30% of the papyrus still missing
+# VOLUTA PHerc. 842: 105 turns with ink, 30% of the papyrus still missing
 
 [![105 turns side by side](figures/strip.jpg)](https://andreashad04.github.io/voluta-pherc0842/)
 
