@@ -9,7 +9,7 @@ node by node. Look at the spot in the scan before you build on it.
 
 ![Turn 83 of PHerc. 842, left the papyrus in the scan, right the same place with the output of the ink model](figures/rows.jpg)
 
-*Turn 83, 2.8 cm of it: left the papyrus as the scan shows it, right the same place with what the ink model sees. It is the output of a model, not a reading, and nobody has edited it.*
+*Turn 83, 2.8 cm of it: left the papyrus as the scan shows it, right the same place with what the ink model sees. It is the output of a model as it came out.*
 
 [![The unrolled strip of PHerc. 842, doubtful places in colour](figures/strip.jpg)](https://andreashad04.github.io/voluta-pherc0842/)
 
@@ -66,7 +66,7 @@ plane in the middle of the scroll. In much of this piece the sheets are pressed 
   1.5 times (2.7 %), 4 the number is in doubt (16 %): the winding model contradicts it, or the place lies beside a cut
   or where the surface slants across the layers.
 - **The numbers of the turns** grow outwards by one and start at 45. The first one is only the innermost sheet I found, so they are names and not a count from the centre.
-- **Ink.** The ink comes from a model. It is not a reading, it also marks some fibres and cracks.
+- **Ink.** The ink comes from a model. It also marks some fibres and cracks.
 
 ## The volume
 
