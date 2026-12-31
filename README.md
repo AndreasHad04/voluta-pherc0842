@@ -24,7 +24,7 @@ Nobody can download a volume of PHerc. 842 yet. I rebuilt one at 7.9 µm from th
 - Turns 101, 102 and 118 have large dark patches from the ink model that don't look like writing.
 - [known_places.csv](known_places.csv) has one place so far: turn 56 is empty on 42% of its round, so a sheet may be missing there, or there's one number too many.
 
-Take the ink as a hint from a model and not as text. A papyrologist still has to look at it.
+The ink comes from a model, so take it as a hint.
 
 ## More
 
