@@ -10,7 +10,7 @@ Nobody can download a volume of PHerc. 842 yet. I rebuilt one at 7.9 µm from th
 
 ## What's special here
 
-**There's no outside test.** Nobody has traced lines or counted turns in this scroll, so I can't say how many of my numbers are right.
+**There's no outside test.** There are no traced lines or counted turns of this scroll to hold it against, so I can't say how many of my numbers are right.
 
 **The meshes will move.** They lie in my own volume. The organisers will make an official one, and then I put the sheets onto that.
 

@@ -23,8 +23,8 @@ from the scan and the models, faults included. The colours, the light and the ta
 ## Why
 
 PHerc. 842 is a carbonised papyrus scroll from Herculaneum, and it is still rolled up. I know of no other unrolling of it. A voluta is one turn of a rolled papyrus.
-Sheets are usually traced by hand or from a hand set seed, piece by piece. I wanted to know what happens when a computer counts all sheets of a whole scroll at
-once, without a traced surface, a seed or a point set by hand, and where that breaks.
+I wanted to know what happens when all sheets of a whole scroll are counted at
+once, and where that breaks.
 
 ## What I tried
 
@@ -41,7 +41,7 @@ once, without a traced surface, a seed or a point set by hand, and where that br
    what lies beside the cut is marked as doubtful. This asks only the scan, not the winding model that made the count. What lay on the tube and the printed parts that hold the scroll went out
    too (49.3 cm2). Parts of a turn that ran back on themselves went out (199 cm2), and so did surface in the noise at the edge of my volume (47 cm2). The turns went from 5,364 to 4,907 cm2, counted on the flat grid. Measured in space the loss is 1,947 cm2, 28.8 %, a good part of
    it steep steps between two sheets.
-6. **Ink.** The public Studio ink model reads the layers around every turn. Nobody has edited what it found.
+6. **Ink.** The public Studio ink model reads the layers around every turn. Its map is shown as it came out.
 
 What goes in besides the scan are the winding model and the centre line of the scroll, which I worked out from the scan. There is no public volume of this scroll yet. I rebuilt one from the X-ray projections the Vesuvius Challenge published in December, with [scrollrebuild](https://github.com/passhatk/scrollrebuild) by passhatk. The organisers have seen it and said it may be shown. They will make an official volume, and then I move the sheets onto it. The code follows under MIT in January.
 
@@ -82,7 +82,7 @@ graphics card. The public tool gives the same block at the same place (correlati
 
 ## How I measured
 
-**No outside test yet.** There are no hand traced fibres and no counted windings of this scroll. What I can say comes
+**No outside test yet.** There are no traced fibres and no counted windings of this scroll to hold it against. What I can say comes
 from the scan itself and from the model that made the count. If you know a place in this scroll by hand, `locate.py` tells you what I made of it.
 
 **Places at random, every line checked twice.** The seed was written down first, then 20 windows of 5 x 5 mm across the scroll were picked at random over all turns and heights. In each
